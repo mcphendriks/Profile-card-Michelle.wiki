@@ -7,7 +7,7 @@ Een visitekaartje is een directe manier om mijn contactgegeven/informatie te ver
 Daarom is belangrijk dat ze als eerste te weten komen wie ik ben. "WHO IS MICHELLE" als belangrijkste genummerd. 
 Deze zin wordt nogmaals benadrukt, doormiddel van een CSS- self-typing text animation toe te passen. "WHO IS MICHELLE" wordt vervolgens herleid naar "about informatie " en "background informatie" 2e nr). Mocht deze informatie aantrekkelijk genoeg zijn kan de klant snel bij mijn contactgegevens komen op de rechterzijde van mijn visitekaartje. (3e nr) en (4e nr)
 
-## Variaties schetsenSchetsminimaal
+##Variaties schetsenSchetsen
 Onderstaand heb ik 6 verschillende schetsen toegelicht, hierin heb ik visuele hiërarchie aangebracht doormiddel van groote, kleur/contract en witruimte. 
 ![IMG_2571](https://user-images.githubusercontent.com/106346778/190459638-2f3382fa-089f-41ed-8156-2e390e61e64e.jpg)
 1e schets: In schets 1 heb ik visuele hiërarchie aangebracht door middel van grote. De zin "" WHO IS MICHELLE" herleidt direct naar wie ben ik. De achtergrond krijgt een kleur waardoor de kaart zelf naar voren wordt gebracht. Doormiddel van een mouse-hover effect wordt de about story weergegeven. 
@@ -29,7 +29,7 @@ De profielfoto trekt meteen aandacht, door middel van een click kom je meteen ui
 
 
 
-**FEEDBACK VISUELE HIËRARCHIE **
+**FEEDBACK VISUELE HIËRARCHIE**
 _Vanuit squat C werd er feedback gegeven op het door mij aangepast visuele hiërarchie visitekaartjes. 
 De collega's vonden vooral de vormgeving creatief en origineel bedacht. Daarnaast geven ze wel aan dat ik meer lettergrootse en kleur mag toepassen, zodat belangrijkste aspecten nog beter naar voren komen. 
  _
