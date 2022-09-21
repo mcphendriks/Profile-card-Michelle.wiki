@@ -9,5 +9,8 @@ Profile card, is een visitekaartje waarmee ik mijzelf presenteer op het world we
 - Testen 
 
 `Navigeer door repository!`
+- Code
+- issues
+- Github Projects
 
 
