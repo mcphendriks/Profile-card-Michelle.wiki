@@ -1,1 +1,1 @@
-Welcome to the Profile-card-Michelle wiki!
+Profile card, is een visitekaartje waarmee ik mijzelf presenteer op het world web! In het visitekaartje maak ik duidelijk wie ik ben en wat mijn ambities zijn. Het visite kaartje beschikt over social media "icon" buttons. Deze wordt gebruikt om naar de social media kanalen te linken.
