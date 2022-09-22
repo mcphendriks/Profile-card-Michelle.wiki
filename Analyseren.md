@@ -1,1 +1,11 @@
-Analyseren
+In de analysefase inventariseer ik wat er moet gebeuren om een taak uitvoeren en formuleer ik een aantal uitgang punten waar je ontwerp aan moet voldoen. Tijdens deze fase heb ik de stof doorlopen en meteen aan de slag gegaan met inspiratie web pages, ik was vooral op zoek naar webpages met interacties en uitblinkende animaties, vervolgens heb ik een code online gevonden die ik als basis code heb gebruikt voor mijn profile card.  
+
+ Dit ontwerp is opgebouwd met behulp van de volgende uitgangspunten:
+- Interactieve website
+- minimalistische uitstraling
+- zachte kleuren 
+- Transformatie effect
+- Contact icons
+
+  Dit ontwerp is tot stand gekomen met behulp van de volgende tools in de analysefase:
+ - [1. ](https://onepagelove.com/page/18)
