@@ -1,7 +1,8 @@
 # CSS basics wijzigen toepassen op visitekaartje 
 
 **Selectors**
-Met de onderstaande twee selectors heb ik de mijn HTML-elementen van styling voorzien. _
+<br>
+_Met de onderstaande twee selectors heb ik de mijn HTML-elementen van gewijzigde styling voorzien._
 * State selectors:hover 
 Ik heb gebruikt gemaakt van een hover-effect. Een hover-effect kan een duidelijk signaal geven om te zien wat klikbaar is. Wanneer gebruikers hun muis over een link bewegen, zullen ze een verandering in kleur of vorm opmerken waardoor ze moeten klikken. Dit voorkomt dat ze links missen. De hover-functie die ik heb gecodeerd is een functie die zorgt voor move-in, move- out effect en daarnaast ook nog een rgba kleur transformatie tijdens het bewegen van de muis over de folder.
 
@@ -10,6 +11,7 @@ Ik heb gebruik gemaakt van een class en Id selector.
 Het attribuut id gebruik je vooral om één specifiek element dat een speciale betekenis of functie op jouw pagina heeft uniek aan te duiden, zoals bijvoorbeeld een verzendknop, container voor andere elementen of een specifieke afbeelding. Het attribuut class kan je gebruiken om verschillende elementen onder een zelfgekozen categorie te hangen, zoals bijvoorbeeld sociale media links, productnamen, de datum van een artikel. Je kan de class attribuut hergebruiken.
 
 **Property**
+<br> _Met de onderstaande twee properties heb ik de mijn HTML-elementen van gewijzigde styling voorzien._
 
 * De Border-box eigenschappen width en height bevatten de inhoud, opvulling en rand, maar niet de marge. Houd er rekening mee dat de opvulling en de rand zich in de doos bevinden. Bijvoorbeeld .box {breedte: 350px; border: 10px effen zwart;} geeft een vak weer dat 350px breed is, met een inhoudsgebied van 330px breed. Het inhoudsvak mag niet negatief zijn en is gevloerd tot 0, waardoor het onmogelijk is om een ​​randvak te gebruiken om het element te laten verdwijnen.
 
