@@ -1,1 +1,1 @@
-Integreren
+ In de integratiefasevoerje voer ik aanpassingendoor zodat iedereen ze kan zien.
