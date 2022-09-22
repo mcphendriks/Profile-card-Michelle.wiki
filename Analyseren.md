@@ -5,14 +5,14 @@ In de analysefase inventariseer ik wat er moet gebeuren om een taak uitvoeren en
 
 
 
-**Dit ontwerp is opgebouwd met behulp van de volgende uitgangspunten: **
+** Dit ontwerp is opgebouwd met behulp van de volgende uitgangspunten: **
 - Interactieve website
 - minimalistische uitstraling
 - zachte kleuren 
 - Transformatie effect
 - Contact icons
 
-**Dit ontwerp is tot stand gekomen met behulp van de volgende tools in de analysefase: **
+** Dit ontwerp is tot stand gekomen met behulp van de volgende tools in de analysefase: **
  - [onepagelove.com](https://onepagelove.com/page/18)
  - [dribbble.com](https://dribbble.com/)
  - [colorhunt.com](https://colorhunt.co/)
