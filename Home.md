@@ -14,7 +14,7 @@ Profile card, is een visitekaartje waarmee ik mijzelf presenteer op het world we
 - [Code HTML](https://github.com/mcphendriks/Profile-card-Michelle/blob/main/index.html)
 - [Code CSS](https://github.com/mcphendriks/Profile-card-Michelle/blob/main/styles/style.css)
 - [Issues](https://github.com/mcphendriks/Profile-card-Michelle/issues)
-- 
+
 
 
 
