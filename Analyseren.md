@@ -2,12 +2,6 @@ In de analysefase inventariseer ik wat er moet gebeuren om een taak uit te voere
 
 
 
-
-<img width="300" alt="Screenshot 2022-09-22 at 12 26 03" src="https://user-images.githubusercontent.com/106346778/191723606-bb6fa46e-e44f-458f-baf5-3dc9cdc93212.png">
-<img width="287" alt="Screenshot 2022-09-22 at 12 26 13" src="https://user-images.githubusercontent.com/106346778/191723578-352d08e1-3e0a-40a4-84c4-358d014986e6.png">
-
-
-
 **Dit ontwerp is opgebouwd met behulp van de volgende uitgangspunten:**
 - Interactieve website
 - minimalistische 
