@@ -10,7 +10,7 @@ Tijdens deze opdracht verwacht ik dat het vormgeven/kleur en symmetrie (ontwerpe
 
 
 
-## Sketch #1 ✏️ 
+## Sketch #1 
 In de ontwerpfase ben ik gestart met de onderstaande schets. 
 Als achtergrond heb ik gebruikt gemaakt van een "bust in silhouette", 
 dit hoort een abstracte oneline sketch van mijn gezicht te worden. Bovendien dient dit ook als klik-functie, na de klik komen de card in een pop-up naar voren. Deze cards lopen als automatische carrousel naar links. Wie ben ik story komt in de linker card in het  midden, card schrijf ik een stukje over mijn ambitie en rechts komt de contactinformatie.
