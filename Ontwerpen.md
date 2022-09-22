@@ -33,10 +33,7 @@ De visuele kaart van een glas/3D-effect en wil daarnaast gebruik maken van licht
 Eindontwerp 🔚 
 Tijdens de testfase heb ik feedback gevraagd van mijn medestudenten, vrijwel iedereen was enthousiast. Wel werd er geadviseerd om meer kleur te gebruiken. De lichte kleuren passen bij mijn huisstijl en het maakt mijn visitekaartje kenmerkend. Mijn kaartje heeft een hover effect _ease in ease out_ en een _rgba class_ effect, zodat de achtergrond zichtbaar is. Linksonder staat het woord "contact" dit woord bezit in _click /flip_ function. Op de achterkant van de kaart staan contactgegevens. 
 
-
-![IMG_2544](https://user-images.githubusercontent.com/106346778/189999318-237a9830-f878-4f32-87c0-e1b6107165e4.jpg)
-
-
+<img width="300" alt="Screenshot 2022-09-13 at 21 42 02" src="https://user-images.githubusercontent.com/106346778/189999318-237a9830-f878-4f32-87c0-e1b6107165e4.jpg">
 
 
 ## Visuele hiërachie 
@@ -58,7 +55,8 @@ Onderstaand heb ik 6 verschillende schetsen toegelicht, hierin heb ik visuele hi
 3e schets: In schets 3 heb ik ervoor gekozen om de 1e (bovenliggende kaart) als eerste te voorzien van "wie ben ik". Doormiddel van en klik verschuift die weg uit het beeld. De 2e card is voorzien van "about" page en de 3 is voorzien van de contactpagina. 
 In de bovenstaande kaart heb ik gebruikt gemaakte van contrast en grote. 
 
-![IMG_2572](https://user-images.githubusercontent.com/106346778/190459661-5d0777f5-519e-4ce0-9125-b69676ef4aaa.jpg)
+<img width="300" alt="Screenshot 2022-09-13 at 21 42 02" src="https://user-images.githubusercontent.com/106346778/190459661-5d0777f5-519e-4ce0-9125-b69676ef4aaa.jpg">
+
 
 1e schets: In schets 1 heb ik rondje geschets, deze rondje verspringen van belangrijk naar minder belangrijk informatie. 
 Als eerste is maar 1 rondje in zicht. Ik heb visuele hiërarchie toegepast door middel contrast en grote. 
