@@ -38,7 +38,9 @@ Tijdens de testfase heb ik feedback gevraagd van mijn medestudenten, vrijwel ied
 ![IMG_2544](https://user-images.githubusercontent.com/106346778/189999318-237a9830-f878-4f32-87c0-e1b6107165e4.jpg)
 
 
-# Visuele hiërachie schets 1
+
+
+## Visuele hiërachie schets 1
 ![IMG_2570](https://user-images.githubusercontent.com/106346778/190457855-794ed3e5-5fa8-45f8-95ef-17a6d1a92ebc.jpg)
 Vanuit de workshop Visual Interface Design heb ik mijzelf de vraag gesteld "wat wil ik als eerste aan mensen laten zien". 
 Deze aspecten heb ik genummerd. Onderstaand staat de schets weergeven met toelichting. 
@@ -47,7 +49,7 @@ Een visitekaartje is een directe manier om mijn contactgegeven/informatie te ver
 Daarom is belangrijk dat ze als eerste te weten komen wie ik ben. "WHO IS MICHELLE" als belangrijkste genummerd. 
 Deze zin wordt nogmaals benadrukt, doormiddel van een CSS- self-typing text animation toe te passen. "WHO IS MICHELLE" wordt vervolgens herleid naar "about informatie " en "background informatie" 2e nr). Mocht deze informatie aantrekkelijk genoeg zijn kan de klant snel bij mijn contactgegevens komen op de rechterzijde van mijn visitekaartje. (3e nr) en (4e nr)
 
-## Variaties schetsenSchetsen
+## Variaties Schetsen
 Onderstaand heb ik 6 verschillende schetsen toegelicht, hierin heb ik visuele hiërarchie aangebracht doormiddel van groote, kleur/contract en witruimte. 
 ![IMG_2571](https://user-images.githubusercontent.com/106346778/190459638-2f3382fa-089f-41ed-8156-2e390e61e64e.jpg)
 1e schets: In schets 1 heb ik visuele hiërarchie aangebracht door middel van grote. De zin "" WHO IS MICHELLE" herleidt direct naar wie ben ik. De achtergrond krijgt een kleur waardoor de kaart zelf naar voren wordt gebracht. Doormiddel van een mouse-hover effect wordt de about story weergegeven. 
