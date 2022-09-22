@@ -22,7 +22,7 @@ Keyframes bevatten welke stijlen het element op bepaalde tijden zal hebben.
 <img width="300" alt="Screenshot 2022-09-13 at 21 42 02" src="https://user-images.githubusercontent.com/106346778/190006880-505d2e43-1dbd-4ffb-bfcf-7f1fedeba7a1.jpg">
 
 
-_**De opbouw van mijn HTML-code voor de Visit card:**_
+_**De opbouw van mijn HTML-code voor het Visitekaartje:**_
 
 **een doctype:** het eerste html element dat je nodig hebt om een webpagina te maken. De browser maakt gebruik van de <!doctype> tag om te weten hoe de webpagina gemaakt moet worden.
 **een html tag:** Het html element markeert het begin en einde van een HTML-document. (altijd het lang attribuut opnemen in een HTML- tag om taal van de webpagina aan te geven.
