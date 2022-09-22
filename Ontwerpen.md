@@ -15,14 +15,14 @@ In de ontwerpfase ben ik gestart met de onderstaande schets.
 Als achtergrond heb ik gebruikt gemaakt van een "bust in silhouette", 
 dit hoort een abstracte oneline sketch van mijn gezicht te worden. Bovendien dient dit ook als klik-functie, na de klik komen de card in een pop-up naar voren. Deze cards lopen als automatische carrousel naar links. Wie ben ik story komt in de linker card in het  midden, card schrijf ik een stukje over mijn ambitie en rechts komt de contactinformatie.
 
-<img width="606" alt="Screenshot 2022-09-13 at 21 41 46" src="https://user-images.githubuserconten
+<img width="300" alt="Screenshot 2022-09-13 at 21 41 46" src="https://user-images.githubuserconten
 ![IMG_2546](https://user-images.githubusercontent.com/106346778/190000160-19c9e2fa-e301-43f3-82a2-ceff99326512.jpg)
 t.com/106346778/189994695-75b62be0-7c10-4cf4-b4d6-b5ce662da7e9.png">
 
 ## Sketch #2 ✏️ 
 In mijn 2e sketch heb ik 4 zwevende kaarten op elkaar getekend met een flip-animatie-effect. In de kaarten wordt veel CSS toegepast, verschillende kleuren, een licht satijnen tintje dat ze een gevoel van diepte en een ruimtelijke uitstraling geeft, 
 
-<img width="611" alt="Screenshot 2022-09-13 at 21 42 02" src="https://user-images.githubusercontent.com/106346778/189994677-5d86e96b-52dc-4167-8496-6f480db7c1ee.png">
+<img width="300" alt="Screenshot 2022-09-13 at 21 42 02" src="https://user-images.githubusercontent.com/106346778/189994677-5d86e96b-52dc-4167-8496-6f480db7c1ee.png">
 
 
 ## Sketch #3 ✏️ 
