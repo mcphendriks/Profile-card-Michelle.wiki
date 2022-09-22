@@ -28,7 +28,7 @@ In mijn 2e sketch heb ik 4 zwevende kaarten op elkaar getekend met een flip-anim
 In de derde sketch zie je een liggend/platte kaart, die vervolgens doormiddel van een hover-effect naar de voorgrond komt. 
 De visuele kaart van een glas/3D-effect en wil daarnaast gebruik maken van lichte kleuren en soft tones, zodat de huisstyl kenmerkend is die ik toepas. In de linker folder komt "Who Is Michelle?" te staan, hierin vertel ik over wie ik ben en wat ik doe, rechts worden mijn dromen, ambities uitgeschreven, er wordt een click knop in verwerkt, waardoor de kaart 180deg flipt. Op de achterkant staan contact gegevens. 
 
-![IMG_2544](https://user-images.githubusercontent.com/106346778/189995040-8a1079bb-7db2-4574-9bc2-63e4e81d0a9c.jpg)
+<img width="300" alt="Screenshot 2022-09-13 at 21 42 02" src="https://user-images.githubusercontent.com/106346778/189995040-8a1079bb-7db2-4574-9bc2-63e4e81d0a9c.jpg">
 
 Eindontwerp 🔚 
 Tijdens de testfase heb ik feedback gevraagd van mijn medestudenten, vrijwel iedereen was enthousiast. Wel werd er geadviseerd om meer kleur te gebruiken. De lichte kleuren passen bij mijn huisstijl en het maakt mijn visitekaartje kenmerkend. Mijn kaartje heeft een hover effect _ease in ease out_ en een _rgba class_ effect, zodat de achtergrond zichtbaar is. Linksonder staat het woord "contact" dit woord bezit in _click /flip_ function. Op de achterkant van de kaart staan contactgegevens. 
