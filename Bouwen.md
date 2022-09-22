@@ -22,7 +22,7 @@ Keyframes bevatten welke stijlen het element op bepaalde tijden zal hebben.
 <img width="300" alt="Screenshot 2022-09-13 at 21 42 02" src="https://user-images.githubusercontent.com/106346778/190006880-505d2e43-1dbd-4ffb-bfcf-7f1fedeba7a1.jpg">
 
 
-**De opbouw van mijn HTML-code voor de Visit card:**
+_**De opbouw van mijn HTML-code voor de Visit card:**_
 
 **een doctype:** het eerste html element dat je nodig hebt om een webpagina te maken. De browser maakt gebruik van de <!doctype> tag om te weten hoe de webpagina gemaakt moet worden.
 **een html tag:** Het html element markeert het begin en einde van een HTML-document. (altijd het lang attribuut opnemen in een HTML- tag om taal van de webpagina aan te geven.
@@ -35,7 +35,7 @@ Een HTML-document bestaat uit twee delen.
 **Class:** Het class attribuut wordt toegepast, wanneer een element niet elke keer in dezelfde stijl moet worden uitgevoerd.
 div: Een DIV (division) is een HTML-element dat je kunt gebruiken om delen van een pagina in te sluiten zoals titel, menu, paragraaf of een zij-item.
 
-## De opbouw van mijn CSS-code voor de Visit card:
+ _**De opbouw van mijn CSS-code voor de Visit card:**_
 
 **margin:** De CSS-marge-eigenschappen worden gebruikt om ruimte rond elementen te creëren, buiten de gedefinieerde randen. Met CSS heb je volledige controle over de marges. Er zijn eigenschappen voor het instellen van de marge voor elke zijde van een element (boven, rechts, onder en links)
 **margin auto:** De browser berekent de marge
