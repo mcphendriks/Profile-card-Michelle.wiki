@@ -1,7 +1,7 @@
 # CSS basics toepassen op visitekaartje 
 
 ## Selectors
-_Met de onderstaande twee selectors heb ik de mijn HTML-elementen van styling voorzien. _
+Met de onderstaande twee selectors heb ik de mijn HTML-elementen van styling voorzien. _
 * State selectors:hover 
 Ik heb gebruikt gemaakt van een hover-effect. Een hover-effect kan een duidelijk signaal geven om te zien wat klikbaar is. Wanneer gebruikers hun muis over een link bewegen, zullen ze een verandering in kleur of vorm opmerken waardoor ze moeten klikken. Dit voorkomt dat ze links missen. De hover-functie die ik heb gecodeerd is een functie die zorgt voor move-in, move- out effect en daarnaast ook nog een rgba kleur transformatie tijdens het bewegen van de muis over de folder.
 
