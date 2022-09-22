@@ -40,7 +40,7 @@ Tijdens de testfase heb ik feedback gevraagd van mijn medestudenten, vrijwel ied
 
 
 
-## Visuele hiërachie schets 
+## Visuele hiërachie 
 ![IMG_2570](https://user-images.githubusercontent.com/106346778/190457855-794ed3e5-5fa8-45f8-95ef-17a6d1a92ebc.jpg)
 Vanuit de workshop Visual Interface Design heb ik mijzelf de vraag gesteld "wat wil ik als eerste aan mensen laten zien". 
 Deze aspecten heb ik genummerd. Onderstaand staat de schets weergeven met toelichting. 
