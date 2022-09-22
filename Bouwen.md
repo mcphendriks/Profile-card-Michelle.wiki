@@ -50,3 +50,6 @@ div: Een DIV (division) is een HTML-element dat je kunt gebruiken om delen van e
 **align-items:** De eigenschap CSS align-items stelt de align-self-waarde in op alle directe onderliggende items als een groep
 **animation:** CSS-animaties maken het mogelijk om overgangen van de ene CSS-stijlconfiguratie naar de andere te animeren. Animaties bestaan ​​uit twee componenten, een stijl die de CSS-animatie beschrijft en een set keyframes die de begin- en eindtoestanden van de animatiestijl aangeven, evenals mogelijke tussenliggende waypoints.
 **font-size:** De CSS-eigenschap font-size stelt de grootte van het lettertype in. Als u de lettergrootte wijzigt, worden ook de grootten van de lettergrootte-relatieve -eenheden bijgewerkt, zoals em, ex, enzovoort.
+
+
+#Visual Interface Design verbeteren van visitekaartje door visuele hiërarchie toe te passen.
