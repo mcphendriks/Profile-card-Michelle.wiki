@@ -2,7 +2,7 @@ In de ontwerpfase neem ik ontwerp beslissingen en zorg ervoor dat ik precies wee
 
 _**Opdracht 1 Visitekaartje Ontwerpen**_
 Voordat ik begon te schetsen, ben ik eerst begonnen met het analyseren. Ik gekeken welke uitgangspunten belangrijk zijn voor het ontwerpen van mijn Visite kaartjes. 
-Tijdens deze opdracht verwacht ik dat het vormgeven/kleur en symmetrie (ontwerpen) makkelijk af gaat, door mijn achtergrond als fashion designer, maar het toepassen van de juiste codes die zorgen voor de juiste functies is nog een groot vraagteken, wel heb ik wat cursussen gedaan en hierdoor weet ik wel wat bepaalde proporties, selectors en HTML-elementen inhouden.  
+
 
 **Wordweb**
 
