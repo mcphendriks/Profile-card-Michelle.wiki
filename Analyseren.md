@@ -5,7 +5,7 @@ In de analysefase inventariseer ik wat er moet gebeuren om een taak uit te voere
 
 
 
-** Dit ontwerp is opgebouwd met behulp van de volgende uitgangspunten: **
+**Dit ontwerp is opgebouwd met behulp van de volgende uitgangspunten:**
 - Interactieve website
 - minimalistische uitstraling
 - zachte kleuren 
