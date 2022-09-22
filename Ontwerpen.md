@@ -1,4 +1,4 @@
-# Welcome to my profile card! ✨ 
+# Welcome to my ontwerp cyclus ✨ 
 
 Voor ik begon te schetsen, ben ik eerst gestart met het doorlopen van de Development lifecycle. Ik ben begonnen met het analyseren en heb eerst gekeken welke uitgangspunten belangrijk zijn voor het ontwerpen van mijn Visite kaartjes. Vervolgens heb ik online inspiratie opgedaan, ik heb gezocht naar lay-outs en inspirerende webpages met een clean, symmertric, minimalistische en experimentele look. Dit helpt mij om creatief te worden.
 
