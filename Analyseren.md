@@ -1,4 +1,4 @@
-In de analysefase inventariseer ik wat er moet gebeuren om een taak uit te voeren en formuleer ik een aantal uitgangspunten waar mijn ontwerp aan moet voldoen. Tijdens deze fase heb ik de stof doorlopen. Vervolgens heb ik online inspiratie opgedaan, ik heb gezocht naar lay-outs en en voor inspirerende webpages. Dit helpt mij om creatief te worden. Tenslot heb ik een codes online gevonden, deze code weergeven het hover effect en glass effect. Ik ben ervaren met de ontwerpfase, maar het schrijven van de code en de logica erachter begrijpen is voor mij nieuw. 
+In de analysefase inventariseer ik wat er moet gebeuren om een taak uit te voeren en formuleer ik een aantal uitgangspunten waar mijn ontwerp aan moet voldoen. Tijdens deze fase heb ik de stof doorlopen. Vervolgens heb ik online inspiratie opgedaan, ik heb gezocht naar lay-outs en en inspirerende webpages. Dit helpt mij om creatief te worden. Tenslot heb ik een codes online gevonden, deze code weergeven het hover effect en glass effect. Ik ben ervaren met de ontwerpfase, maar het schrijven van de code en de logica erachter begrijpen is voor mij nieuw. 
 
 
 
