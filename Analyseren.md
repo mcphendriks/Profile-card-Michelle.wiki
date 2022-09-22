@@ -8,4 +8,4 @@ In de analysefase inventariseer ik wat er moet gebeuren om een taak uitvoeren en
 - Contact icons
 
   Dit ontwerp is tot stand gekomen met behulp van de volgende tools in de analysefase:
- - [1. ](https://onepagelove.com/page/18)
+ - [onepagelove ](https://onepagelove.com/page/18)
