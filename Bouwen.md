@@ -52,4 +52,4 @@ div: Een DIV (division) is een HTML-element dat je kunt gebruiken om delen van e
 **font-size:** De CSS-eigenschap font-size stelt de grootte van het lettertype in. Als u de lettergrootte wijzigt, worden ook de grootten van de lettergrootte-relatieve -eenheden bijgewerkt, zoals em, ex, enzovoort.
 
 
-#Visual Interface Design verbeteren van visitekaartje door visuele hiërarchie toe te passen.
+# Visual Interface Design verbeteren van visitekaartje door visuele hiërarchie toe te passen.
