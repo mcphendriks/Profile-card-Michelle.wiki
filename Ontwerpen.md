@@ -1,4 +1,4 @@
-_Visitekaartje Ontwerpen_
+**_Visitekaartje Ontwerpen_**
 
 In de ontwerpfase neem ik ontwerp beslissingen en zorg ervoor dat ik precies weet wat ik moet gaan bouwen. Voordat ik begon te schetsen, ben ik eerst begonnen met het analyseren. Ik gekeken welke uitgangspunten belangrijk zijn voor het ontwerpen van mijn Visite kaartjes. 
 
