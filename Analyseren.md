@@ -12,7 +12,7 @@ In de analysefase inventariseer ik wat er moet gebeuren om een taak uit te voere
 - Transformatie effect
 - Contact icons
 
-** Dit ontwerp is tot stand gekomen met behulp van de volgende tools in de analysefase: **
+**Dit ontwerp is tot stand gekomen met behulp van de volgende tools in de analysefase:**
  - [onepagelove.com](https://onepagelove.com/page/18)
  - [dribbble.com](https://dribbble.com/)
  - [colorhunt.com](https://colorhunt.co/)
