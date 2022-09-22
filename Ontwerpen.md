@@ -1,4 +1,8 @@
-# Welcome to my ontwerp cyclus ✨ 
+In de ontwerpfase neem ik ontwerp beslissingen en zorg ervoor dat ik precies weet wat ik moet gaan bouwen  
+
+_**Opdracht Ontwerp jouw visitekaartje-60 minVisitekaartjeOntwerpen**_
+
+Schets in je boekje!•Wat wil je over jezelf vertellen? •Waar ben je geboren? Waar woon je nu? Wat is je lievelingseten? Heb je een bijbaan? Zit je op een sport? •Heb je ambities? Waar wil je goed in worden? •Wat zou een leraar van je vorige school over jou vertellen? En wat zeggen je vrienden?2. Bespreek je schets met je squaden vraag om feedback3. Schets een definitieve versie van je visitekaartje
 
 Voor ik begon te schetsen, ben ik eerst gestart met het doorlopen van de Development lifecycle. Ik ben begonnen met het analyseren en heb eerst gekeken welke uitgangspunten belangrijk zijn voor het ontwerpen van mijn Visite kaartjes. Vervolgens heb ik online inspiratie opgedaan, ik heb gezocht naar lay-outs en inspirerende webpages met een clean, symmertric, minimalistische en experimentele look. Dit helpt mij om creatief te worden.
 
