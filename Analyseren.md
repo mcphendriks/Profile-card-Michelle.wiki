@@ -1,6 +1,6 @@
-In de analysefase inventariseer ik wat er moet gebeuren om een taak uit te voeren en formuleer ik een aantal uitgangspunten waar je ontwerp aan moet voldoen. Tijdens deze fase heb ik de stof doorlopen en meteen aan de slag gegaan met inspiratie webpages. In deze fase was vooral op zoek naar webpages met interacties en uitblinkende animaties, vervolgens heb ik een codes online gevonden die het hover effect en het glass effect weergeven. Ik ben ervaren met de ontwerpfase, maar het schrijven van de code en de logica erachter begrijpen is voor mij nieuw. 
+In de analysefase inventariseer ik wat er moet gebeuren om een taak uit te voeren en formuleer ik een aantal uitgangspunten waar mijn ontwerp aan moet voldoen. Tijdens deze fase heb ik de stof doorlopen. Vervolgens heb ik online inspiratie opgedaan, ik heb gezocht naar lay-outs en en voor inspirerende webpages. Dit helpt mij om creatief te worden. Tenslot heb ik een codes online gevonden, deze code weergeven het hover effect en glass effect. Ik ben ervaren met de ontwerpfase, maar het schrijven van de code en de logica erachter begrijpen is voor mij nieuw. 
 
-Vervolgens heb ik online inspiratie opgedaan, ik heb gezocht naar lay-outs en inspirerende webpages met een clean, symmertric, minimalistische en experimentele look. Dit helpt mij om creatief te worden.
+
 
 
 <img width="300" alt="Screenshot 2022-09-22 at 12 26 03" src="https://user-images.githubusercontent.com/106346778/191723606-bb6fa46e-e44f-458f-baf5-3dc9cdc93212.png">
@@ -10,7 +10,8 @@ Vervolgens heb ik online inspiratie opgedaan, ik heb gezocht naar lay-outs en in
 
 **Dit ontwerp is opgebouwd met behulp van de volgende uitgangspunten:**
 - Interactieve website
-- minimalistische uitstraling
+- minimalistische 
+- symmertric
 - zachte kleuren 
 - Transformatie effect
 - Contact icons
