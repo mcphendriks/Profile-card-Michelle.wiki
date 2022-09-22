@@ -50,8 +50,7 @@ Deze zin wordt nogmaals benadrukt, doormiddel van een CSS- self-typing text anim
 ## Variaties Schetsen
 Onderstaand heb ik 6 verschillende schetsen toegelicht, hierin heb ik visuele hiërarchie aangebracht doormiddel van groote, kleur/contract en witruimte. 
 
-<img width="300" alt="Screenshot 2022-09-13 at 21 42 02" src="https://user-images.githubusercontent.com/106346778/191745456-14e41e2c-794d-4602-a5de-8a974e0867d0.jpg">
-
+<img width="300" alt="Screenshot 2022-09-13 at 21 42 02" src="https://user-images.githubusercontent.com/106346778/191746107-4a5430d0-02b5-4992-a711-f79a0ac6e8be.jpg">
 
 1e schets: In schets 1 heb ik visuele hiërarchie aangebracht door middel van grote. De zin "" WHO IS MICHELLE" herleidt direct naar wie ben ik. De achtergrond krijgt een kleur waardoor de kaart zelf naar voren wordt gebracht. Doormiddel van een mouse-hover effect wordt de about story weergegeven. 
 
