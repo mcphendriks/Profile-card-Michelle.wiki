@@ -19,8 +19,8 @@ Het attribuut id gebruik je vooral om één specifiek element dat een speciale b
 Om CSS-animatie te gebruiken, moet je eerst enkele keyframes voor de animatie specificeren.
 Keyframes bevatten welke stijlen het element op bepaalde tijden zal hebben.
 
+<img width="300" alt="Screenshot 2022-09-13 at 21 42 02" src="https://user-images.githubusercontent.com/106346778/190006880-505d2e43-1dbd-4ffb-bfcf-7f1fedeba7a1.jpg">
 
-![IMG_2547](https://user-images.githubusercontent.com/106346778/190006880-505d2e43-1dbd-4ffb-bfcf-7f1fedeba7a1.jpg)
 
 **De opbouw van mijn HTML-code voor de Visit card:**
 
