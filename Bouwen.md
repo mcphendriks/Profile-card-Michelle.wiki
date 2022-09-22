@@ -1,3 +1,5 @@
+# CSS basics toepassen op visitekaartje 
+
 # Selectors
 _Met de onderstaande twee selectors heb ik de mijn HTML-elementen van styling voorzien. _
 * State selectors:hover 
