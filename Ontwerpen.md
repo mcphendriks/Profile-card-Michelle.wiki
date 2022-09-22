@@ -4,6 +4,7 @@ In de ontwerpfase neem ik ontwerp beslissingen en zorg ervoor dat ik precies wee
 
 
 **Wordweb**
+<br>
 Ik heb gebruik gemaakt van een wordweb om iets over mijzelf te vertellen
 
 <img width="300" alt="Screenshot 2022-09-13 at 21 42 02" src="https://user-images.githubusercontent.com/106346778/190000336-a273d46e-1c1c-4f03-bbc6-4c4b190a016e.jpg">
