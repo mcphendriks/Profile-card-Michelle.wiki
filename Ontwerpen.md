@@ -37,7 +37,7 @@ Tijdens de testfase heb ik feedback gevraagd van mijn medestudenten, vrijwel ied
 
 
 ## Visuele hiërachie 
-![IMG_2570](https://user-images.githubusercontent.com/106346778/190457855-794ed3e5-5fa8-45f8-95ef-17a6d1a92ebc.jpg)
+<img width="300" alt="Screenshot 2022-09-13 at 21 42 02"https://user-images.githubusercontent.com/106346778/190457855-794ed3e5-5fa8-45f8-95ef-17a6d1a92ebc.jpg">
 Vanuit de workshop Visual Interface Design heb ik mijzelf de vraag gesteld "wat wil ik als eerste aan mensen laten zien". 
 Deze aspecten heb ik genummerd. Onderstaand staat de schets weergeven met toelichting. 
 
@@ -47,7 +47,8 @@ Deze zin wordt nogmaals benadrukt, doormiddel van een CSS- self-typing text anim
 
 ## Variaties Schetsen
 Onderstaand heb ik 6 verschillende schetsen toegelicht, hierin heb ik visuele hiërarchie aangebracht doormiddel van groote, kleur/contract en witruimte. 
-![IMG_2571](https://user-images.githubusercontent.com/106346778/190459638-2f3382fa-089f-41ed-8156-2e390e61e64e.jpg)
+<img width="300" alt="Screenshot 2022-09-13 at 21 42 02"https://user-images.githubusercontent.com/106346778/190459638-2f3382fa-089f-41ed-8156-2e390e61e64e.jpg">
+
 1e schets: In schets 1 heb ik visuele hiërarchie aangebracht door middel van grote. De zin "" WHO IS MICHELLE" herleidt direct naar wie ben ik. De achtergrond krijgt een kleur waardoor de kaart zelf naar voren wordt gebracht. Doormiddel van een mouse-hover effect wordt de about story weergegeven. 
 
 2e schets: In schets 2 heb ik visuele hiërarchie aangebracht door middel van vorm en kleur contract.
