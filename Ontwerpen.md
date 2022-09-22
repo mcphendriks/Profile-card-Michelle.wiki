@@ -1,8 +1,6 @@
-**In de ontwerpfase neem ik ontwerp beslissingen en zorg ervoor dat ik precies weet wat ik moet gaan bouwen**
+_Visitekaartje Ontwerpen_
 
-_Opdracht 1 Visitekaartje Ontwerpen_
-
-Voordat ik begon te schetsen, ben ik eerst begonnen met het analyseren. Ik gekeken welke uitgangspunten belangrijk zijn voor het ontwerpen van mijn Visite kaartjes. 
+In de ontwerpfase neem ik ontwerp beslissingen en zorg ervoor dat ik precies weet wat ik moet gaan bouwen. Voordat ik begon te schetsen, ben ik eerst begonnen met het analyseren. Ik gekeken welke uitgangspunten belangrijk zijn voor het ontwerpen van mijn Visite kaartjes. 
 
 
 **Wordweb**
