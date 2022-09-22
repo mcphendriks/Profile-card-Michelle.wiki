@@ -1,4 +1,4 @@
-###In de ontwerpfase neem ik ontwerp beslissingen en zorg ervoor dat ik precies weet wat ik moet gaan bouwen  
+### In de ontwerpfase neem ik ontwerp beslissingen en zorg ervoor dat ik precies weet wat ik moet gaan bouwen  
 
 _**Opdracht 1 Visitekaartje Ontwerpen**_
 
