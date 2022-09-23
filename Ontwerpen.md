@@ -72,7 +72,6 @@ De profielfoto trekt meteen aandacht, door middel van een click kom je meteen ui
 3e schets: In schets 3 heb ik hiërarchie toegepast door middel van een hovereffect. Mijn naam (Hi, my name is Michelle) verschijnt als 1e in beeld, vervolgens wordt de muis gehoverd over de kaart en verschijnt er meer persoonlijke informatie in beeld. 
 
 
-
 **FEEDBACK VISUELE HIËRARCHIE**
 _Vanuit squat C werd er feedback gegeven op het door mij aangepast visuele hiërarchie visitekaartjes. 
 De collega's vonden vooral de vormgeving creatief en origineel bedacht. Daarnaast geven ze wel aan dat ik meer lettergrootse en kleur mag toepassen, zodat belangrijkste aspecten nog beter naar voren komen. 
