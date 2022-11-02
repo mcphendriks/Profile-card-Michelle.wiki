@@ -73,6 +73,6 @@ De profielfoto trekt meteen aandacht, door middel van een click kom je meteen ui
 
 
 **FEEDBACK VISUELE HIËRARCHIE**
-_Vanuit squat C werd er feedback gegeven op het door mij aangepast visuele hiërarchie visitekaartjes. 
+Vanuit squat C werd er feedback gegeven op het door mij aangepast visuele hiërarchie visitekaartjes. 
 De collega's vonden vooral de vormgeving creatief en origineel bedacht. Daarnaast geven ze wel aan dat ik meer lettergrootse en kleur mag toepassen, zodat belangrijkste aspecten nog beter naar voren komen. 
  
