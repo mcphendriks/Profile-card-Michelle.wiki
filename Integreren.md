@@ -1,3 +1,4 @@
- In de integratiefasevoerje voer ik aanpassingendoor zodat iedereen ze kan zien.
+In deze integratie fase voer ik aanpassingen door zodat iedereen ze kan zien.
+Ik heb commits toegevoegd, zodat al mijn aanpassingen bijgehouden kunnen worden. 
 
-1.Commit Eerstvoegje de nieuwecode toe aanje lokalerepositoryzodatGithubweetwat de nieuwsteversieis. 2. Push Daarnaga je de code uploadennaarde onlinerepositoryop Github.3. PublicerenTot slot ga je je opdrachtpublicerenmet behulpvan GithubPages. 
+
